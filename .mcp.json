@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "ollama": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "ollama-mcp@2.1.0"],
+      "env": {
+        "OLLAMA_HOST": "http://127.0.0.1:11434"
+      }
+    },
+    "postgres": {
+      "command": "cmd",
+      "args": [
+        "/c", "npx", "-y", "@henkey/postgres-mcp-server@1.0.7",
+        "--connection-string", "${POSTGRES_CONNECTION_STRING}"
+      ]
+    },
+    "playwright": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "@playwright/mcp@0.0.86"]
+    }
+  }
+}
